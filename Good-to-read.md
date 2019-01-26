@@ -1,0 +1,1 @@
+Platformer Character friction - http://www.box2d.org/forum/viewtopic.php?t=4733
